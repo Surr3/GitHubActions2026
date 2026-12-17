@@ -1,6 +1,5 @@
 package car;
 
-
 public class Car {
     String regNumber = "";
     String regNumber3 = "";
